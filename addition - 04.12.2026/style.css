@@ -1,0 +1,26 @@
+body {
+    background-color: lavender;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: purple;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    background-color: coral;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+h2 {
+    color: green;
+}
